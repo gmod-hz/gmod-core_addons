@@ -74,10 +74,10 @@
 	url = https://github.com/Nak2/NikNaks
 [submodule "lib_sfs"]
 	path = lib_sfs
-	url = https://github.com/Srlion/sfs
+	url = https://github.com/gmod-hz/Srlion_sfs
 [submodule "lib_shook"]
 	path = lib_shook
-	url = https://github.com/Srlion/Hook-Library
+	url = https://github.com/gmod-hz/Srlion_Hook-Library
 [submodule "mediaplayer"]
 	path = mediaplayer
 	url = https://github.com/PurrCoding/gm-mediaplayer
@@ -337,3 +337,9 @@
 [submodule "gterminal-universal"]
 	path = gterminal-universal
 	url = https://github.com/Zanik231/gTerminal-Universal
+[submodule "swep_tacrp_interops"]
+	path = swep_tacrp_interops
+	url = https://github.com/TacRP-EX-Creators-Club/tacrp_interops
+[submodule "swep_tacrp_pa"]
+	path = swep_tacrp_pa
+	url = https://github.com/TacRP-EX-Creators-Club/tacrp_pa
